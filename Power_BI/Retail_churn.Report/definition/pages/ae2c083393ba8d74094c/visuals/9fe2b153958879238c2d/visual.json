@@ -173,7 +173,7 @@
                     "Measure": {
                       "Expression": {
                         "SourceRef": {
-                          "Entity": "Calendar"
+                          "Entity": "_Measures"
                         }
                       },
                       "Property": "Scatter Color"
